@@ -6,3 +6,5 @@
 !Sales_Dashboard.pbix
 !.gitignore
 !LICENSE
+!assets/
+!assets/*.png
