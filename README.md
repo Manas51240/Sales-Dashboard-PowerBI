@@ -27,7 +27,7 @@ The dashboard is structured into **5 main analytics sections**, utilizing a mode
 
 ### 1. Finance Dashboard (Overview)
 Provides an executive-level summary of the entire business performance, including key KPIs and broad trends.
-![Finance Overview](assets/dashboard_overview.png)
+![Finance Overview](screenshots/dashboard_overview.png)
 - **KPIs Tracked**: Total Sales (₹118.73M), Total Profit (₹16.89M), Total COGS (₹101.83M), Units Sold (700).
 - **Core Visuals**: Sales Trend Over Time (Line Chart), Profit by Country (Bar Chart), Sales by Product (Donut & Tree Map), and Sales/Profit by Segment (Clustered Column Chart).
 
@@ -35,7 +35,7 @@ Provides an executive-level summary of the entire business performance, includin
 
 ### 2. Revenue Analysis
 Drills down specifically into revenue-generating channels, product performance, and year-over-year growth.
-![Revenue Analysis](assets/revenue_analysis.png)
+![Revenue Analysis](screenshots/revenue_analysis.png)
 - **KPIs Tracked**: Total Revenue (₹118.73M), Profit Margin % (14.23%), Best Selling Product (Paseo), Unique Units Sold (510).
 - **Core Visuals**: Revenue Trend Over Time, Revenue by Country (Pie Chart), Revenue by Segment, Revenue by Year/Quarter (Waterfall Chart), and Revenue Per Product (Bar Chart).
 
@@ -43,7 +43,7 @@ Drills down specifically into revenue-generating channels, product performance, 
 
 ### 3. Detailed Analytics
 Focuses on deep-dive performance grids, average discounts, and detailed segment analysis.
-![Detailed Analytics](assets/detailed_analytics.png)
+![Detailed Analytics](screenshots/detailed_analytics.png)
 - **KPIs Tracked**: Total Sales, Total Profit, Average Discount % (7.20%), Total Units Sold.
 - **Core Visuals**: Sales vs Profit by Country, Sales by Segment, and a comprehensive **Country × Product Performance Matrix** (Pivot Table).
 
@@ -51,7 +51,7 @@ Focuses on deep-dive performance grids, average discounts, and detailed segment 
 
 ### 4. Product Performance
 Specifically monitors the sales volume, profit margins, and averages for the individual products sold.
-![Product Performance](assets/product_performance.png)
+![Product Performance](screenshots/product_performance.png)
 - **KPIs Tracked**: Total Products (6), Total Sales, Total Profit, Units Sold.
 - **Core Visuals**: Sales Trend Over Time, Unit Sold by Product, Sales by Product (Bar Chart), and a detailed **Product Sales & Profitability Table**.
 
@@ -59,7 +59,7 @@ Specifically monitors the sales volume, profit margins, and averages for the ind
 
 ### 5. Insights & Analytics
 Leverages Power BI's advanced analytical capabilities to present key contributors, highest margins, and segment ranking.
-![Insights](assets/insights.png)
+![Insights](screenshots/insights.png)
 - **KPIs Tracked**: Most Selling Product (Paseo), Highest Profit Country (France), Best Performing Segment (Government), Profit Margin % (14.23%).
 - **Core Visuals**: Sum of Sales by Month and Product, Sales by Segment (Funnel), Sales by Product (Scatter Plot), and AI-based Key Influencer Analysis.
 
@@ -70,19 +70,22 @@ Leverages Power BI's advanced analytical capabilities to present key contributor
 | Layer / Component | Technologies Used |
 | --- | --- |
 | **BI Platform** | Microsoft Power BI Desktop |
-| **Data Cleaning** | Power Query (M Language) for cleaning, type casting, and filtering |
+| **Query Editor** | Power Query (Data cleaning, type casting, and filtering) |
 | **Data Modeling** | Star Schema Relationships and Date Dimension table mapping |
 | **Language** | DAX (Data Analysis Expressions) for calculated measures & KPIs |
 | **UI/UX Design** | Custom theme with Glassmorphism sidebar, cards, and consistent visual layouts |
 
 ---
 
-## 📂 Repository Contents
+## 📂 Repository Structure
 
 | File / Folder | Description |
 | --- | --- |
-| `assets/` | Folder containing dashboard screenshots and visual assets |
-| [Sales_Dashboard.pbix](Sales_Dashboard.pbix) | Power BI Dashboard Source File |
+| `dataset/` | Folder containing the source data (`Finance_Dataset.xlsx`) |
+| `docs/` | Folder for documentation and project guidelines |
+| `screenshots/` | Folder containing dashboard screenshots and visual assets |
+| [dashboard.pbix](dashboard.pbix) | Power BI Dashboard Source File |
+| [report.pdf](report.pdf) | PDF format report of the dashboard results |
 | [README.md](README.md) | Comprehensive Project Documentation |
 | [LICENSE](LICENSE) | MIT License Documentation |
 
@@ -101,7 +104,7 @@ During the development of this dashboard, the following core BI and data enginee
 ## 🚀 How to Use
 
 1. Clone or download this repository.
-2. Open the [Sales_Dashboard.pbix](Sales_Dashboard.pbix) file using **Microsoft Power BI Desktop**.
+2. Open the [dashboard.pbix](dashboard.pbix) file using **Microsoft Power BI Desktop**.
 3. Use the navigation sidebar on the left side of the screen to move between the 5 dashboard pages.
 4. Interact with the visual elements using the **Country**, **Year/Quarter**, and **Segment** slicers at the top of each page.
 

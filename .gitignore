@@ -1,10 +1,19 @@
-# Ignore all files by default to ensure no datasets, questions, or other files are tracked
+# Ignore all files by default to prevent tracking of backup or temp files
 *
 
-# Allow the specific dashboard and documentation files
+# Allow the specific structure files
 !README.md
-!Sales_Dashboard.pbix
+!dashboard.pbix
 !.gitignore
 !LICENSE
-!assets/
-!assets/*.png
+!report.pdf
+
+# Allow directory structures
+!screenshots/
+!screenshots/*.png
+
+!dataset/
+!dataset/*
+
+!docs/
+!docs/*
