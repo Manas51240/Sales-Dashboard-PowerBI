@@ -51,6 +51,7 @@ The objective of this dashboard is to transform raw business data into meaningfu
 | ----------------------- | ----------------------- |
 | [Sales_Dashboard.pbix](file:///e:/Assignments%20ExcelR/Power%20BI%20Assignment%20(Completed)/Sales_Dashboard.pbix) | Power BI Dashboard File |
 | [README.md](file:///e:/Assignments%20ExcelR/Power%20BI%20Assignment%20(Completed)/README.md)               | Project Documentation   |
+| [LICENSE](file:///e:/Assignments%20ExcelR/Power%20BI%20Assignment%20(Completed)/LICENSE)                 | Project License         |
 
 ---
 
