@@ -1,0 +1,7 @@
+# Ignore all files by default to ensure no datasets, questions, or other files are tracked
+*
+
+# Allow the specific dashboard and documentation files
+!README.md
+!Sales_Dashboard.pbix
+!.gitignore
